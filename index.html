@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề cương HK2 lần 2 - Khối 12</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card" id="loginCard">
+      <h1>Web ôn tập HK2 lần 2</h1>
+      <p class="muted">Hỗ trợ câu A/B/C/D, đúng/sai và nhập đáp án mã số.</p>
+      <input type="password" id="accessCode" placeholder="Nhập mã truy cập" />
+      <button id="loginBtn">Vào làm bài</button>
+      <p id="loginMessage" class="message"></p>
+    </div>
+
+    <div class="card hidden" id="quizCard">
+      <div class="topbar">
+        <div>
+          <h1>ĐỀ CƯƠNG ÔN TẬP HK2 LẦN 2</h1>
+          <p class="muted">Không giới hạn thời gian</p>
+        </div>
+        <div class="timerWrap">
+          <span>Thời gian:</span>
+          <strong id="timer">Không giới hạn</strong>
+        </div>
+      </div>
+
+      <div class="studentBox">
+        <label for="studentName">Họ tên:</label>
+        <input type="text" id="studentName" placeholder="Nhập họ tên" />
+      </div>
+
+      <div class="legend">
+        <b>Dạng hỗ trợ:</b> chọn A/B/C/D, đúng/sai, nhập mã số đáp án như 124, và ô trả lời ngắn cho câu tự do.
+      </div>
+
+      <form id="quizForm"></form>
+
+      <div class="actions">
+        <button type="button" id="submitBtn">Nộp bài</button>
+      </div>
+
+      <div id="result" class="result"></div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
